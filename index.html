@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Saver</title>
+  <link rel="stylesheet" href="./css/index.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌐 My Favorite Websites</h1>
+
+    <div class="form">
+      <label for="webName">Website Name:</label>
+      <input type="text" id="webName" placeholder="Enter website name" />
+
+      <label for="webLink">Website Link:</label>
+      <input type="url" id="webLink" placeholder="Enter website link" />
+
+      <button onclick="saveWeb()">Add Website</button>
+    </div>
+
+    <table id="sites"></table>
+  </div>
+
+  <script src="./js/index.js"></script>
+</body>
+</html>
